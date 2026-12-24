@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="PAPO — independent sports journalism platform concept by Francis Francis. Interactive fictional-content prototype.">
+<title>PAPO — The story beyond the score</title>
+<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#feed">Skip to stories</a>
+<header class="top"><div class="wrap header"><a class="brand" href="#home" aria-label="PAPO home">PAP<span>O</span></a><nav aria-label="Main navigation"><button data-view="reader" aria-pressed="true">The newsroom</button><button data-view="workflow" aria-pressed="false">Editorial demo</button><button data-view="saved" aria-pressed="false">Saved <span id="savedCount">0</span></button></nav><span class="region">TZ · AFRICA · GLOBAL</span></div></header>
+<main class="wrap" id="home">
+<div class="disclaimer"><strong>PORTFOLIO PROTOTYPE</strong><span>All news is fictional. Editorial roles and verification are simulated; no live reporting, authentication or publishing.</span></div>
+<section id="reader" class="view">
+<section class="hero"><div class="hero-content"><div class="eyebrow">INDEPENDENT SPORTS JOURNALISM</div><h1>The story<br>beyond<br>the score<span>.</span></h1><p>Built around trust, source protection, and the moments that shape the beautiful game.</p><a href="#feed" class="primary">Explore the newsroom</a></div><div class="art" aria-hidden="true"><div class="pitch"><i></i><b></b><div class="center"></div></div><div class="number">90<span>+</span></div><span class="hero-stamp">FOOTBALL<br>WITHOUT BORDERS</span><span class="art-index">PAPO / 01</span></div></section>
+<div class="metrics"><div><span>01</span><strong>Football first</strong><small>Local insight. Global perspective.</small></div><div><span>02</span><strong>Source protection</strong><small>Reporter names hidden from readers.</small></div><div><span>03</span><strong>Editorial trust</strong><small>Verification and review in the vision.</small></div></div>
+<section id="feed"><div class="section-heading"><div><div class="eyebrow">THE DAILY READ</div><h2>Latest stories</h2></div><label for="search">Search <input id="search" type="search" placeholder="Teams, stories, topics…"></label></div>
+<div class="filters" role="group" aria-label="Story categories"><button aria-pressed="true" data-category="All">All stories</button><button aria-pressed="false" data-category="Tanzania">Tanzania</button><button aria-pressed="false" data-category="Africa">Africa</button><button aria-pressed="false" data-category="Global">Global</button><button aria-pressed="false" data-category="Transfers">Transfers</button><button aria-pressed="false" data-category="Analysis">Analysis</button></div>
+<div class="grid" id="stories" aria-live="polite"></div></section>
+</section>
+<section id="workflow" class="view" hidden><div class="workflow-intro"><div class="eyebrow">PRODUCT VISION · INTERACTIVE SIMULATION</div><h1>Trust behind<br>every story<span>.</span></h1><p>Explore the intended editorial flow: an account must be verified by an authorized editor; the reader never receives the reporter's identity. This prototype uses only fictional accounts and browser-local state.</p></div>
+<ol class="pipeline"><li id="stage0"><span>01</span> Reporter verification</li><li id="stage1"><span>02</span> Story submission</li><li id="stage2"><span>03</span> Editor review</li><li id="stage3"><span>04</span> Anonymous publication</li></ol>
+<div class="workflow-grid"><article class="panel"><div class="eyebrow">EDITOR · SIMULATED</div><h2>Review demo account</h2><p>Private reporter reference: DEMO-004. No names or personal records exist in this simulation.</p><p id="verifiedStatus" class="status" aria-live="polite">Verification pending</p><button id="verify" class="primary">Verify demo reporter</button></article>
+<article class="panel"><div class="eyebrow">REPORTER · SIMULATED</div><h2>Submit fictional story</h2><p>A sample local training update is prepared. Only a verified demo reporter can submit it.</p><button id="submitStory" class="primary" disabled>Submit draft for review</button><p id="submissionStatus" class="status" aria-live="polite">Waiting for verification</p></article>
+<article class="panel"><div class="eyebrow">EDITOR · SIMULATED</div><h2>Review and approve</h2><p>Check the sample headline and source note before approving.</p><button id="approve" class="primary" disabled>Approve sample story</button><p id="approvalStatus" class="status" aria-live="polite">Waiting for submission</p></article>
+<article class="panel"><div class="eyebrow">PUBLIC PREVIEW · SIMULATED</div><h2>Reader's view</h2><p id="publicationStatus" class="status" aria-live="polite">No story approved yet</p><div id="publication" hidden><span class="tag">FICTIONAL DEMO</span><h3>Training ground notes: a new tactical chapter</h3><p>By PAPO newsroom · Reporter identity withheld in reader view.</p><p>This fictional report shows how a reviewed article could appear without exposing its author.</p></div><button id="reset" class="secondary">Reset simulation</button></article></div>
+<div class="note"><strong>Engineering status:</strong> The local project has an initial Django foundation and health endpoint. This separate front-end demo illustrates planned newsroom behavior; server-side verification, permissions, persistence, review and publication are not implemented here.</div>
+</section>
+<section id="saved" class="view" hidden><div class="workflow-intro"><div class="eyebrow">YOUR READING LIST</div><h1>Saved stories<span>.</span></h1><p>Bookmarks are stored only for this page session.</p></div><div class="grid" id="savedStories" aria-live="polite"></div></section>
+</main>
+<footer><div class="wrap footer"><div><a class="brand" href="#home">PAP<span>O</span></a><p>Sports media concept · PerodeAI</p></div><p>Portfolio prototype by Francis Francis. Fictional editorial content. No connection to real clubs, reporters or news outlets.</p></div></footer>
+<dialog id="articleDialog" aria-labelledby="articleTitle"><button class="close" id="closeDialog" aria-label="Close article">×</button><div class="eyebrow" id="articleCategory"></div><h2 id="articleTitle"></h2><p class="article-meta">Fictional editorial sample · PAPO newsroom · Reporter identity withheld in reader view</p><div id="articleBody"></div><button class="secondary" id="dialogSave">Save story</button></dialog>
+</body>
+</html>
