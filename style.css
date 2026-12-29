@@ -11,3 +11,9 @@
   100%{transform:perspective(600px) rotateY(0deg) rotateZ(0deg) scale(1)}
 }
 @media(prefers-reduced-motion:reduce){.header .brand{animation:none!important;transform:none!important}}
+
+/* PerodeAI corporate endorsement — original master symbol, product brand retained. */
+.perodeai-endorsement{display:inline-flex;align-items:center;gap:8px;min-width:0;flex-wrap:wrap;font-size:.82rem;line-height:1.4}
+.perodeai-endorsement img{display:block;flex:none;object-fit:contain}
+button:not(:disabled):active{transform:scale(.97)}
+@media(prefers-reduced-motion:reduce){button:not(:disabled):active{transform:none!important}}
